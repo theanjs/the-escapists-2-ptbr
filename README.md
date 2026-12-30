@@ -1,6 +1,6 @@
 # The Escapists 2 — Tradução PT-BR 🇧🇷
 
-**Versão 7 · Windows / Steam · Tradução de fãs não oficial**
+**Tradução V7 · Instalador 7.0.1 beta · Windows / Steam · Tradução de fãs não oficial**
 
 [Português](#português) | [English](#english)
 
@@ -29,11 +29,11 @@ Inclui interface, configurações, itens, receitas, tutoriais, missões, diálog
 1. No GitHub, selecione **Code → Download ZIP** (ou clone o repositório).
 2. Extraia **todo** o ZIP para uma pasta comum; não execute o instalador dentro do ZIP.
 3. Feche The Escapists 2.
-4. Execute `Install-PTBR.cmd` com um duplo clique. O instalador procura automaticamente o jogo nas bibliotecas Steam. Se não encontrar, cole a pasta do jogo (Steam → Biblioteca → The Escapists 2 → Gerenciar → Explorar arquivos locais).
+4. Execute `Install-PTBR.cmd` com um duplo clique. O instalador verifica os hashes dos arquivos. Se detectar o bloqueio de arquivos baixados da internet, mostra os scripts e solicita autorização. Confira o código e, se confiar na origem, pressione **S** (ou **Y**) para desbloquear somente os scripts verificados. O instalador procura o jogo nas bibliotecas Steam; se não encontrar, cole a pasta do jogo (Steam → Biblioteca → The Escapists 2 → Gerenciar → Explorar arquivos locais).
 5. Confira o caminho exibido e confirme com **S**. Aguarde a compilação e a mensagem de sucesso. Pode levar alguns minutos.
 6. Inicie o jogo pela Steam e selecione o idioma **English** nas opções. Essa coluna é substituída pelo PT-BR.
 
-Não é necessário baixar executáveis de terceiros. Os scripts `.cmd` e `.ps1` estão disponíveis para auditoria; eles não acessam a rede, não modificam configurações permanentes de segurança e não pedem elevação automática. Se o Windows bloquear scripts baixados da internet, revise o código e, somente se confiar na origem, abra as propriedades do ZIP e escolha **Desbloquear**, caso a opção exista, antes de extrair novamente. Não desative o antivírus nem reduza a segurança global do PowerShell. Se houver uma política organizacional, respeite-a.
+Não é necessário baixar executáveis de terceiros. Os scripts `.cmd` e `.ps1` estão disponíveis para auditoria; eles não acessam a rede, não modificam configurações permanentes de segurança e não pedem elevação automática. O launcher 7.0.1 verifica os hashes SHA-256 dos arquivos antes de pedir consentimento para remover a marca de origem da internet dos scripts verificados. Os hashes confirmam integridade, não a identidade do publicador. Se recusar, nada é desbloqueado; se os hashes não corresponderem, a instalação é cancelada. Nenhuma política de execução é modificada; políticas que bloqueiem scripts sem assinatura (AllSigned/Restricted) continuam sendo respeitadas. Não desative o antivírus nem reduza a segurança do PowerShell.
 
 ### Atualização e desinstalação
 
@@ -61,6 +61,7 @@ TE2-PTBR/
 ├── CHANGELOG.md
 ├── .gitignore
 ├── scripts/
+│   ├── Launch-PTBR.cmd
 │   ├── Build-PTBR.ps1
 │   └── Manage-PTBR.ps1
 └── translations/
@@ -107,11 +108,11 @@ Includes UI, settings, items, crafting, tutorials, quests, dialogue, cutscenes, 
 1. Select **Code → Download ZIP** on GitHub (or clone the repository).
 2. Extract the entire archive into a normal folder; do not run the installer from inside the ZIP.
 3. Close The Escapists 2.
-4. Double-click `Install-PTBR.cmd`. It detects Steam libraries automatically. If detection fails, paste the game directory (Steam Library → The Escapists 2 → Manage → Browse local files).
+4. Double-click `Install-PTBR.cmd`. It checks package hashes. If Windows marked the downloaded scripts, it shows the paths and asks for permission. Review the source and, if you trust it, press **Y** (or **S**) to unblock only the verified scripts. It detects Steam libraries automatically; if detection fails, paste the game directory (Steam Library → The Escapists 2 → Manage → Browse local files).
 5. Check the displayed path and press **Y** to confirm. Wait for the local build and success message. It may take a few minutes.
 6. Launch the game via Steam and select **English** in the language options. The patch replaces that language column with Brazilian Portuguese.
 
-No third-party executable is required. The `.cmd` and `.ps1` scripts are available to inspect; they do not access the network, permanently change security settings or automatically elevate privileges. If Windows blocks internet-downloaded scripts, inspect the source first and, only if you trust the archive, use the ZIP's Properties → **Unblock** option if available, before extracting it again. Do not disable antivirus protection or lower global PowerShell security settings. Respect any organizational security policies.
+No third-party executable is required. The `.cmd` and `.ps1` scripts are available to inspect; they do not access the network, permanently change security settings or automatically elevate privileges. The 7.0.1 launcher verifies SHA-256 hashes before asking permission to remove the internet-origin mark from verified scripts. Hashes verify integrity, not publisher identity. Declining leaves the files blocked; a hash mismatch aborts installation. No execution policy is changed; AllSigned/Restricted policies still apply. Do not disable antivirus protection or lower PowerShell security settings.
 
 ### Updating and uninstalling
 
