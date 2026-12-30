@@ -1,0 +1,10 @@
+# Never commit original or patched game assets, local backups or distribution artifacts.
+*.assets
+*.assets.*
+*.bak
+*.tmp
+*.zip
+*.exe
+*.dll
+work/
+dist/
