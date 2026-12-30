@@ -127,6 +127,6 @@ Report issues with the translation version, operating system, affected prison/me
 
 ### Credits / Direitos e créditos
 
-This is an independent, unofficial fan project. The Escapists 2 and its original content belong to their respective rights holders, including Team17 and the game's developers. The project is not affiliated with or endorsed by them. The translation was created from the legitimate local game copy, without using a third-party translation. Keep the repository private during testing; obtain the appropriate permission before any wider distribution. No license for the original game or third-party content is granted here.
+This is an independent, unofficial fan project. The Escapists 2 and its original content belong to their respective rights holders, including Team17 and the game's developers. The project is not affiliated with or endorsed by them. The translation was created from the legitimate local game copy, without using a third-party translation. This beta is available for community testing; please respect the rights of the original content holders. No license for the original game or third-party content is granted here.
 
-Este é um projeto independente, sem vínculo com os desenvolvedores ou a publicadora. Os direitos do jogo e de seu conteúdo original permanecem com seus titulares. Não há autorização para redistribuir o jogo; confirme as permissões necessárias antes de ampliar o acesso à tradução.
+Este é um projeto independente, sem vínculo com os desenvolvedores ou a publicadora. Os direitos do jogo e de seu conteúdo original permanecem com seus titulares. A tradução beta está disponível para testes da comunidade. Não redistribua arquivos originais do jogo e respeite os direitos dos titulares.
